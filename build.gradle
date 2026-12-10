@@ -64,3 +64,6 @@ shadowJar {
     mergeServiceFiles()
     exclude 'META-INF/*.SF', 'META-INF/*.DSA', 'META-INF/*.RSA'
 }
+jar {
+    archiveClassifier = 'plain'
+}
