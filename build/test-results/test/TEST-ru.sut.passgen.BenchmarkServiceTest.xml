@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.sut.passgen.BenchmarkServiceTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-10T13:55:40" hostname="CULT-OF-THREE-L" time="3.756">
+  <properties/>
+  <testcase name="higherComplexityMeansHigherEntropy()" classname="ru.sut.passgen.BenchmarkServiceTest" time="0.103"/>
+  <testcase name="measuredTimeIsPositive()" classname="ru.sut.passgen.BenchmarkServiceTest" time="0.29"/>
+  <testcase name="csvFileContainsHeaderAndRows()" classname="ru.sut.passgen.BenchmarkServiceTest" time="1.116"/>
+  <testcase name="runReturnsResultForEveryComplexityAndLength()" classname="ru.sut.passgen.BenchmarkServiceTest" time="0.958"/>
+  <testcase name="emptyLengthListIsRejected()" classname="ru.sut.passgen.BenchmarkServiceTest" time="0.004"/>
+  <testcase name="listenerIsCalledForEachResult()" classname="ru.sut.passgen.BenchmarkServiceTest" time="1.271"/>
+  <testcase name="zeroRepeatsAreRejected()" classname="ru.sut.passgen.BenchmarkServiceTest" time="0.003"/>
+  <system-out><![CDATA[16:55:40.575 [Test worker] INFO  BenchmarkService - РЎС‚Р°СЂС‚ Р·Р°РјРµСЂРѕРІ: РґР»РёРЅ 1, РїРѕРІС‚РѕСЂРѕРІ 1
+16:55:41.655 [Test worker] INFO  BenchmarkService - Р—Р°РјРµСЂС‹ Р·Р°РєРѕРЅС‡РµРЅС‹, РїРѕР»СѓС‡РµРЅРѕ СЂРµР·СѓР»СЊС‚Р°С‚РѕРІ: 4
+16:55:41.692 [Test worker] INFO  BenchmarkService - РЎС‚Р°СЂС‚ Р·Р°РјРµСЂРѕРІ: РґР»РёРЅ 2, РїРѕРІС‚РѕСЂРѕРІ 1
+16:55:42.648 [Test worker] INFO  BenchmarkService - Р—Р°РјРµСЂС‹ Р·Р°РєРѕРЅС‡РµРЅС‹, РїРѕР»СѓС‡РµРЅРѕ СЂРµР·СѓР»СЊС‚Р°С‚РѕРІ: 8
+16:55:42.660 [Test worker] INFO  BenchmarkService - РЎС‚Р°СЂС‚ Р·Р°РјРµСЂРѕРІ: РґР»РёРЅ 1, РїРѕРІС‚РѕСЂРѕРІ 1
+16:55:43.928 [Test worker] INFO  BenchmarkService - Р—Р°РјРµСЂС‹ Р·Р°РєРѕРЅС‡РµРЅС‹, РїРѕР»СѓС‡РµРЅРѕ СЂРµР·СѓР»СЊС‚Р°С‚РѕРІ: 4
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.sut.passgen.ConsoleRunnerTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-10T13:55:43" hostname="CULT-OF-THREE-L" time="1.315">
+  <properties/>
+  <testcase name="benchWorksWithCustomLengths()" classname="ru.sut.passgen.ConsoleRunnerTest" time="1.194"/>
+  <testcase name="genPrintsPasswordAndStats()" classname="ru.sut.passgen.ConsoleRunnerTest" time="0.019"/>
+  <testcase name="unknownCommandReturnsError()" classname="ru.sut.passgen.ConsoleRunnerTest" time="0.0"/>
+  <testcase name="unknownLanguageReturnsError()" classname="ru.sut.passgen.ConsoleRunnerTest" time="0.002"/>
+  <testcase name="passwordIsWrittenToFile()" classname="ru.sut.passgen.ConsoleRunnerTest" time="0.026"/>
+  <testcase name="unknownOptionReturnsError()" classname="ru.sut.passgen.ConsoleRunnerTest" time="0.001"/>
+  <testcase name="noArgumentsPrintHelp()" classname="ru.sut.passgen.ConsoleRunnerTest" time="0.003"/>
+  <testcase name="tooLargeLengthReturnsError()" classname="ru.sut.passgen.ConsoleRunnerTest" time="0.003"/>
+  <testcase name="nonNumericLengthReturnsError()" classname="ru.sut.passgen.ConsoleRunnerTest" time="0.002"/>
+  <testcase name="longPasswordIsNotPrintedFully()" classname="ru.sut.passgen.ConsoleRunnerTest" time="0.052"/>
+  <system-out><![CDATA[16:55:43.946 [Test worker] INFO  BenchmarkService - РЎС‚Р°СЂС‚ Р·Р°РјРµСЂРѕРІ: РґР»РёРЅ 2, РїРѕРІС‚РѕСЂРѕРІ 1
+16:55:45.137 [Test worker] INFO  BenchmarkService - Р—Р°РјРµСЂС‹ Р·Р°РєРѕРЅС‡РµРЅС‹, РїРѕР»СѓС‡РµРЅРѕ СЂРµР·СѓР»СЊС‚Р°С‚РѕРІ: 8
+16:55:45.140 [Test worker] INFO  ConsoleRunner - Р“РµРЅРµСЂР°С†РёСЏ РїР°СЂРѕР»СЏ: РґР»РёРЅР° 20, Р°Р»С„Р°РІРёС‚ 62 СЃРёРјРІРѕР»РѕРІ
+16:55:45.160 [Test worker] WARN  ConsoleRunner - РќРµРІРµСЂРЅС‹Рµ РїР°СЂР°РјРµС‚СЂС‹: РќРµРёР·РІРµСЃС‚РЅС‹Р№ СЏР·С‹Рє: fr (РґРѕСЃС‚СѓРїРЅС‹: en, ru, el)
+16:55:45.164 [Test worker] INFO  ConsoleRunner - Р“РµРЅРµСЂР°С†РёСЏ РїР°СЂРѕР»СЏ: РґР»РёРЅР° 30, Р°Р»С„Р°РІРёС‚ 62 СЃРёРјРІРѕР»РѕРІ
+16:55:45.190 [Test worker] WARN  ConsoleRunner - РќРµРІРµСЂРЅС‹Рµ РїР°СЂР°РјРµС‚СЂС‹: РќРµРёР·РІРµСЃС‚РЅС‹Р№ РїР°СЂР°РјРµС‚СЂ: --color
+16:55:45.198 [Test worker] WARN  ConsoleRunner - РќРµРІРµСЂРЅС‹Рµ РїР°СЂР°РјРµС‚СЂС‹: Р”Р»РёРЅР° РїР°СЂРѕР»СЏ РґРѕР»Р¶РЅР° Р±С‹С‚СЊ РѕС‚ 1 РґРѕ 1000000, Р° РїРµСЂРµРґР°РЅРѕ 5000000
+16:55:45.204 [Test worker] WARN  ConsoleRunner - РќРµРІРµСЂРЅС‹Рµ РїР°СЂР°РјРµС‚СЂС‹: РџР°СЂР°РјРµС‚СЂ --length РґРѕР»Р¶РµРЅ Р±С‹С‚СЊ С†РµР»С‹Рј С‡РёСЃР»РѕРј, Р° РїРѕР»СѓС‡РµРЅРѕ: abc
+16:55:45.207 [Test worker] INFO  ConsoleRunner - Р“РµРЅРµСЂР°С†РёСЏ РїР°СЂРѕР»СЏ: РґР»РёРЅР° 10000, Р°Р»С„Р°РІРёС‚ 62 СЃРёРјРІРѕР»РѕРІ
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
